@@ -1,3 +1,3 @@
-# Template Mod
+# Edit Coin Count
 
-Edit about.md to change this
+Edit amount of coins in a level
